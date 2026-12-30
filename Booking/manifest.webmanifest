@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "KLEZCAR Booking",
+  "short_name": "KLEZCAR Booking",
+  "description": "Aplikasi KLEZCAR Booking",
+  "lang": "ms-MY",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#14223f",
+  "theme_color": "#14223f",
+  "icons": [
+    {
+      "src": "./icons/klezcar.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
